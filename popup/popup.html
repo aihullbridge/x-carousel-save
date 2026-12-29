@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>X Carousel Copier</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="header">
+    <div class="title-row">
+      <h1>X Carousel Copier</h1>
+      <button id="rescanBtn" class="btn-icon" type="button" title="Rescan current page">Rescan</button>
+    </div>
+    <label class="toggle-row">
+      <input id="autoAdvanceToggle" type="checkbox" checked>
+      <span>Auto-advance carousels when scanning</span>
+    </label>
+  </header>
+
+  <main id="content" class="content">
+    <div id="status" class="status">Scanning current X tab…</div>
+    <div id="gallery" class="gallery" hidden></div>
+  </main>
+
+  <footer class="footer">
+    <div class="selection-bar">
+      <span id="selectedCount">0 selected</span>
+      <div class="selection-links">
+        <button id="selectAllBtn" class="link-btn" type="button">All</button>
+        <button id="selectNoneBtn" class="link-btn" type="button">None</button>
+      </div>
+    </div>
+    <div class="actions">
+      <button id="copyRichBtn" class="btn btn-primary" type="button" disabled title="Paste all images into Docs, Word, Notion, Notes, Email">Copy for Paste</button>
+      <button id="copyPngBtn" class="btn btn-secondary" type="button" disabled title="Combine slides into one PNG image for Slack, Discord, Figma">Copy PNG</button>
+      <button id="copyUrlsBtn" class="btn btn-secondary" type="button" disabled title="Copy full-resolution image links">URLs</button>
+    </div>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

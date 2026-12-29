@@ -1,0 +1,58 @@
+.xcs-save-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  margin-left: 8px;
+  border: 1px solid rgba(29, 155, 240, 0.35);
+  border-radius: 9999px;
+  background: rgba(29, 155, 240, 0.1);
+  color: #1d9bf0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+  align-self: center;
+}
+
+.xcs-save-btn:hover {
+  background: rgba(29, 155, 240, 0.2);
+  border-color: rgba(29, 155, 240, 0.65);
+}
+
+.xcs-save-btn.xcs-busy {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.xcs-toast {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 2147483647;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: #0f1419;
+  color: #ffffff;
+  border: 1px solid rgba(29, 155, 240, 0.5);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  opacity: 0;
+  transform: translateY(8px);
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.xcs-toast.xcs-toast-error {
+  border-color: rgba(244, 33, 46, 0.7);
+  background: #2b0f12;
+}
+
+.xcs-toast.xcs-toast-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
